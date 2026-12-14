@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/notes
 
-Create Note. Requires authentication.
+Create Note. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

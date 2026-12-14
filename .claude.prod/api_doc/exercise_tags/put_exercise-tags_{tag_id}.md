@@ -1,6 +1,6 @@
 # PUT /exercise-tags/{tag_id}
 
-Update Exercise Tag. Requires authentication.
+Update Exercise Tag. Requires `exercise` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

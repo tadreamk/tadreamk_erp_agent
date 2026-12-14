@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/interview-confirm
 
-Interview Confirm. Requires authentication.
+Interview Confirm. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

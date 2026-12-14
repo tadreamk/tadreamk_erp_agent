@@ -1,6 +1,6 @@
 # POST /expenses
 
-Create Expense Route. Requires authentication.
+Create Expense Route. Requires `expense-management` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

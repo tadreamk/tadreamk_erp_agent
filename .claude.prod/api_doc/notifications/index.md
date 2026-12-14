@@ -9,24 +9,8 @@ Authentication: See per-endpoint docs. Most endpoints require JWT (`Authorizatio
 
 | Method | Path | Auth | Description | File |
 |--------|------|------|-------------|------|
-| GET | /notification-settings/ | `)
-    settings = email_settings_crud.get_all_settings(db)
-    return {
-        ` whitelist | List Settings | [get_notification-settings_.md](get_notification-settings_.md) |
-| PUT | /notification-settings/{category_key} | `)
-    try:
-        setting = email_settings_crud.update_setting(
-            db,
-            category_key,
-            is_enabled=payload.is_enabled,
-            updated_by=user.username,
-        )
-    except ValueError as exc:
-        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc
-    if setting is None:
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
-            detail=f` whitelist | Update Setting | [put_notification-settings_{category_key}.md](put_notification-settings_{category_key}.md) |
+| GET | /notification-settings/ | `notification-settings` whitelist | List Settings | [get_notification-settings_.md](get_notification-settings_.md) |
+| PUT | /notification-settings/{category_key} | `notification-settings` whitelist | Update Setting | [put_notification-settings_{category_key}.md](put_notification-settings_{category_key}.md) |
 | GET | /notifications/ | Authenticated | List Notifications | [get_notifications_.md](get_notifications_.md) |
 | PUT | /notifications/read-all | Authenticated | Mark All As Read | [put_notifications_read-all.md](put_notifications_read-all.md) |
 | GET | /notifications/unread-count | Authenticated | Get Unread Count | [get_notifications_unread-count.md](get_notifications_unread-count.md) |

@@ -23,19 +23,21 @@ Get My Onboarding. Requires authentication.
     "updated_at": "datetime",
     "documents": [
       {
-        "id": {},
-        "onboarding_id": {},
-        "template_id": {},
-        "template_name": {},
-        "document_type": {},
-        "pdf_url": {},
-        "onedrive_url_employee": {},
-        "onedrive_url_admin": {},
+        "id": "uuid",
+        "onboarding_id": "uuid",
+        "template_id": "uuid",
+        "template_name": "string",
+        "document_type": "string",
+        "pdf_url": "string",
+        "onedrive_url_employee": "string",
+        "onedrive_url_admin": "string",
         "field_values": {},
-        "fields": {},
-        "is_locked": {},
-        "created_at": {},
-        "updated_at": {}
+        "fields": [
+          {}
+        ],
+        "is_locked": false,
+        "created_at": "datetime",
+        "updated_at": "datetime"
       }
     ]
   },

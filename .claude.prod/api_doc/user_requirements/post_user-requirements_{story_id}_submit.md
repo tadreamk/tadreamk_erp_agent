@@ -1,6 +1,6 @@
 # POST /user-requirements/{story_id}/submit
 
-Submit Story. Requires authentication.
+Submit Story. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

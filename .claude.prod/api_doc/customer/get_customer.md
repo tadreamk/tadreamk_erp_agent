@@ -1,6 +1,6 @@
 # GET /customer
 
-List Customers. Requires authentication.
+List Customers. Requires `customer-management` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

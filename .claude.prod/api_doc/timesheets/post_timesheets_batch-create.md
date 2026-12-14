@@ -1,6 +1,6 @@
 # POST /timesheets/batch-create
 
-Batch Create Timesheets. Requires authentication.
+Batch Create Timesheets. Requires `timesheet` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |
@@ -30,16 +30,16 @@ Batch Create Timesheets. Requires authentication.
       "status": "string",
       "entries": [
         {
-          "date": {},
-          "hours": {},
-          "remark": {}
+          "date": "date",
+          "hours": "0",
+          "remark": ""
         }
       ],
       "weekly_summaries": [
         {
-          "week_start": {},
-          "week_end": {},
-          "total_hours": {}
+          "week_start": "date",
+          "week_end": "date",
+          "total_hours": "string"
         }
       ],
       "total_hours": "string",

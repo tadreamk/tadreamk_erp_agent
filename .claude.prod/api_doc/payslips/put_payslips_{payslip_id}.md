@@ -1,6 +1,6 @@
 # PUT /payslips/{payslip_id}
 
-Update Payslip. Requires authentication.
+Update Payslip. Requires `payslip` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # PUT /expenses/{expense_id}/allocation
 
-Update Expense Allocation Route. Requires authentication.
+Update Expense Allocation Route. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

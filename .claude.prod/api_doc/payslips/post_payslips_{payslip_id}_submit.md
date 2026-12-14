@@ -1,6 +1,6 @@
 # POST /payslips/{payslip_id}/submit
 
-Submit Payslip. Requires authentication.
+Submit Payslip. Requires `payslip` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

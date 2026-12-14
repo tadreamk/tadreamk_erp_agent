@@ -7,8 +7,8 @@ Authentication: See per-endpoint docs. Most endpoints require JWT (`Authorizatio
 
 | Method | Path | Auth | Description | File |
 |--------|------|------|-------------|------|
-| GET | /equipment | Authenticated | List Equipment | [get_equipment.md](get_equipment.md) |
-| POST | /equipment | Authenticated | Create Equipment | [post_equipment.md](post_equipment.md) |
+| GET | /equipment | `equipment-management` whitelist | List Equipment | [get_equipment.md](get_equipment.md) |
+| POST | /equipment | `equipment-management` whitelist | Create Equipment | [post_equipment.md](post_equipment.md) |
 | GET | /equipment/me | Authenticated employee | List My Equipment | [get_equipment_me.md](get_equipment_me.md) |
-| GET | /equipment/{equipment_id} | Authenticated | Get Equipment | [get_equipment_{equipment_id}.md](get_equipment_{equipment_id}.md) |
-| PUT | /equipment/{equipment_id} | Authenticated | Update Equipment | [put_equipment_{equipment_id}.md](put_equipment_{equipment_id}.md) |
+| GET | /equipment/{equipment_id} | `equipment-management` whitelist | Get Equipment | [get_equipment_{equipment_id}.md](get_equipment_{equipment_id}.md) |
+| PUT | /equipment/{equipment_id} | `equipment-management` whitelist | Update Equipment | [put_equipment_{equipment_id}.md](put_equipment_{equipment_id}.md) |

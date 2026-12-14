@@ -1,6 +1,6 @@
 # GET /market-research/stats
 
-Get Stats. Requires authentication.
+Get Stats. Requires `market-research` whitelist.
 
 **Response:**
 ```json
@@ -13,4 +13,5 @@ Get Stats. Requires authentication.
 
 **Errors:**
 - `401` — Not authenticated
+- `403` — No `market-research` whitelist access
 - `404` — Not found

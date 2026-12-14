@@ -1,6 +1,6 @@
 # PUT /job-posts/{job_post_id}
 
-Update Job Post. Requires authentication.
+Update Job Post. Requires `job-posts` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

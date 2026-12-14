@@ -1,6 +1,6 @@
 # GET /articles
 
-List Articles. Requires authentication.
+List Articles. Requires `articles` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

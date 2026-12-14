@@ -1,16 +1,6 @@
 # PUT /contracts/{contract_id}
 
-Update Contract. Requires `)
-    contract = get_contract_or_404_by_id(db, contract_id)
-    contract = contract_write_ops.update_contract(
-        db,
-        contract=contract,
-        updated_by=user.username,
-        fields=payload.model_dump(exclude_unset=True),
-    )
-    return APIResponse(
-        success=True,
-        message=` whitelist.
+Update Contract. Requires `contracts` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

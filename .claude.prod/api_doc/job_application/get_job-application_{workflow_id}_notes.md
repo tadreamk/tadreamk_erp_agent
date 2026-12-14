@@ -1,6 +1,6 @@
 # GET /job-application/{workflow_id}/notes
 
-List Notes. Requires authentication.
+List Notes. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

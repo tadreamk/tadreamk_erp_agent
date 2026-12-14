@@ -1,6 +1,6 @@
 # GET /funding-sources/{source_id}
 
-Get Funding Source. Requires authentication.
+Get Funding Source. Requires `funding-sources` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

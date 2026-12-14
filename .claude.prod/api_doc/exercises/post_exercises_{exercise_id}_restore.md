@@ -1,6 +1,6 @@
 # POST /exercises/{exercise_id}/restore
 
-Restore Exercise. Requires authentication.
+Restore Exercise. Requires `exercise` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,11 +1,6 @@
 # GET /contracts/{contract_id}
 
-Get Contract. Requires `)
-    entry = get_contract_or_404_by_id(db, contract_id)
-    log_sensitive_read(
-        db,
-        caller_username=user.username,
-        endpoint=f` whitelist.
+Get Contract. Requires `contracts` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

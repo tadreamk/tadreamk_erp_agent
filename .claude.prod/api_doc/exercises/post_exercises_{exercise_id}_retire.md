@@ -1,6 +1,6 @@
 # POST /exercises/{exercise_id}/retire
 
-Retire Exercise. Requires authentication.
+Retire Exercise. Requires `exercise` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

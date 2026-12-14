@@ -1,11 +1,6 @@
 # GET /bank-accounts/{username}
 
-Get Bank Account. Requires `)
-    entry = get_bank_account_or_404_by_username(db, username)
-    log_sensitive_read(
-        db,
-        caller_username=user.username,
-        endpoint=f` whitelist.
+Get Bank Account. Requires `bank-accounts` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

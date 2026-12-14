@@ -1,6 +1,6 @@
 # DELETE /expense-categories/{category_id}
 
-Delete Expense Category. Requires authentication.
+Delete Expense Category. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

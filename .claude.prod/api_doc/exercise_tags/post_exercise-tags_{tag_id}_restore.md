@@ -1,6 +1,6 @@
 # POST /exercise-tags/{tag_id}/restore
 
-Restore Exercise Tag. Requires authentication.
+Restore Exercise Tag. Requires `exercise` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # GET /document-templates
 
-List Document Templates. Requires authentication.
+List Document Templates. Requires `document-templates` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |
@@ -20,15 +20,17 @@ List Document Templates. Requires authentication.
       "category": "string",
       "fields": [
         {
-          "field_key": {},
-          "title": {},
-          "data_type": {},
-          "description": {},
-          "options": {},
-          "input_by_role": {},
-          "input_by_username": {},
-          "section": {},
-          "group": {},
+          "field_key": "string",
+          "title": "string",
+          "data_type": "string",
+          "description": "string",
+          "options": [
+            "string"
+          ],
+          "input_by_role": "string",
+          "input_by_username": "string",
+          "section": "string",
+          "group": "string",
           "default_value": {}
         }
       ],

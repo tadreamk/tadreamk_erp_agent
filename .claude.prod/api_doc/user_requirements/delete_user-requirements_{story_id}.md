@@ -1,6 +1,6 @@
 # DELETE /user-requirements/{story_id}
 
-Cancel Story. Requires authentication.
+Cancel Story. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

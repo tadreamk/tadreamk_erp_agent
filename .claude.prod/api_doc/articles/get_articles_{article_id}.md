@@ -1,6 +1,6 @@
 # GET /articles/{article_id}
 
-Get Article. Requires authentication.
+Get Article. Requires `articles` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

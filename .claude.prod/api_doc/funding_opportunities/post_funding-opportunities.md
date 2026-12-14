@@ -1,6 +1,6 @@
 # POST /funding-opportunities
 
-Create Funding Opportunity. Requires authentication.
+Create Funding Opportunity. Requires `funding-sources` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

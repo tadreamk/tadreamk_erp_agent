@@ -1,6 +1,6 @@
 # POST /payslips/batch-create
 
-Batch Create Payslips. Requires authentication.
+Batch Create Payslips. Requires `payslip` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

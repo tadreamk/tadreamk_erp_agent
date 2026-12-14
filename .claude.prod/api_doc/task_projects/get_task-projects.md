@@ -1,6 +1,6 @@
 # GET /task-projects
 
-List Task Projects. Requires authentication.
+List Task Projects. Requires `task-projects` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

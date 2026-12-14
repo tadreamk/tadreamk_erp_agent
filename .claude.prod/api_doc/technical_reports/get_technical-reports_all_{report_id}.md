@@ -1,6 +1,6 @@
 # GET /technical-reports/all/{report_id}
 
-Get Report For Oversight. Requires authentication.
+Get Report For Oversight. Requires `technical-reports` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

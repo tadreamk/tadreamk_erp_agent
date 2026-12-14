@@ -8,8 +8,8 @@ Authentication: See per-endpoint docs. Most endpoints require JWT (`Authorizatio
 
 | Method | Path | Auth | Description | File |
 |--------|------|------|-------------|------|
-| GET | /timesheets | Authenticated employee | List Timesheets | [get_timesheets.md](get_timesheets.md) |
-| POST | /timesheets/batch-create | Authenticated employee | Batch Create Timesheets | [post_timesheets_batch-create.md](post_timesheets_batch-create.md) |
+| GET | /timesheets | `timesheet` whitelist | List Timesheets | [get_timesheets.md](get_timesheets.md) |
+| POST | /timesheets/batch-create | `timesheet` whitelist | Batch Create Timesheets | [post_timesheets_batch-create.md](post_timesheets_batch-create.md) |
 | GET | /timesheets/mine | Authenticated employee | List My Timesheets | [get_timesheets_mine.md](get_timesheets_mine.md) |
 | GET | /timesheets/my-team | Authenticated employee | List My Team Timesheets | [get_timesheets_my-team.md](get_timesheets_my-team.md) |
 | DELETE | /timesheets/{workflow_id} | Authenticated employee | Soft Delete Timesheet | [delete_timesheets_{workflow_id}.md](delete_timesheets_{workflow_id}.md) |

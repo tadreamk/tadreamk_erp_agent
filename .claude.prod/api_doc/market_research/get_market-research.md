@@ -1,6 +1,6 @@
 # GET /market-research
 
-List Companies. Requires authentication.
+List Companies. Requires `market-research` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

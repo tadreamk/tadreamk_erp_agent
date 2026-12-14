@@ -1,6 +1,6 @@
 # GET /expense-categories/{category_id}
 
-Get Expense Category. Requires authentication.
+Get Expense Category. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

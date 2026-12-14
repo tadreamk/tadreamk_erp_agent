@@ -1,7 +1,6 @@
 # POST /contracts/
 
-Create Contract. Requires `)
-    fields = payload.model_dump(exclude={` whitelist.
+Create Contract. Requires `contracts` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

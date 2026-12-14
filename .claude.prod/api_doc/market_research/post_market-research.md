@@ -1,6 +1,6 @@
 # POST /market-research
 
-Create Company. Requires authentication.
+Create Company. Requires `market-research` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

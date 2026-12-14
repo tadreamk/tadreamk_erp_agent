@@ -1,6 +1,6 @@
 # GET /timesheets
 
-List Timesheets. Requires authentication.
+List Timesheets. Requires `timesheet` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

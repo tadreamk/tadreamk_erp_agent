@@ -1,6 +1,6 @@
 # POST /funding-sources
 
-Create Funding Source. Requires authentication.
+Create Funding Source. Requires `funding-sources` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

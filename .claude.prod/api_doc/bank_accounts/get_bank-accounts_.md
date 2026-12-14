@@ -1,13 +1,6 @@
 # GET /bank-accounts/
 
-List Bank Accounts. Requires `)
-    rows, total = bank_account_queries.list_bank_accounts_left_join_employee(
-        db, search=search, page=page, limit=limit
-    )
-    log_sensitive_read(
-        db,
-        caller_username=user.username,
-        endpoint=` whitelist.
+List Bank Accounts. Requires `bank-accounts` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

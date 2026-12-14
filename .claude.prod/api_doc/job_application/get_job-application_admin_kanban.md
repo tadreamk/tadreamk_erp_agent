@@ -1,6 +1,6 @@
 # GET /job-application/admin/kanban
 
-Admin Kanban. Requires authentication.
+Admin Kanban. Requires `job-applications` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

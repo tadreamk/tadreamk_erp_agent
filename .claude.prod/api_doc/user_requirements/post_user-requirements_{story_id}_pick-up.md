@@ -1,6 +1,6 @@
 # POST /user-requirements/{story_id}/pick-up
 
-Pick Up Story. Requires authentication.
+Pick Up Story. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

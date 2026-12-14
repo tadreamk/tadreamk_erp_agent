@@ -1,6 +1,6 @@
 # GET /bank-statements/bank-accounts
 
-List Distinct Bank Accounts. Requires authentication.
+List Distinct Bank Accounts. Requires `bank-statements` whitelist.
 
 **Response:**
 ```json
@@ -16,4 +16,5 @@ List Distinct Bank Accounts. Requires authentication.
 
 **Errors:**
 - `401` — Not authenticated
+- `403` — No `bank-statements` whitelist access
 - `404` — Not found

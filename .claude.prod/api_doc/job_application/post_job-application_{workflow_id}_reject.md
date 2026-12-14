@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/reject
 
-Reject. Requires authentication.
+Reject. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

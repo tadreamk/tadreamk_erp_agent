@@ -1,6 +1,6 @@
 # POST /reimbursement/finance/{request_id}/reject
 
-Finance Reject Route. Requires authentication.
+Finance Reject Route. Requires `reimbursement` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

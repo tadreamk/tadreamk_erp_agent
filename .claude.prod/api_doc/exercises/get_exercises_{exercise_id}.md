@@ -1,6 +1,6 @@
 # GET /exercises/{exercise_id}
 
-Get Exercise. Requires authentication.
+Get Exercise. Requires `exercise` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

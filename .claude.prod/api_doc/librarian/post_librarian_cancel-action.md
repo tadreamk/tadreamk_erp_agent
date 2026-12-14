@@ -1,6 +1,6 @@
 # POST /librarian/cancel-action
 
-Cancel Action. Requires authentication.
+Cancel Action. Requires `librarian` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

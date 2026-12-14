@@ -1,6 +1,6 @@
 # POST /calendar/company-events
 
-Create Company Event. Requires authentication.
+Create Company Event. Requires `company-events` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

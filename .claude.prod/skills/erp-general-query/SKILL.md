@@ -32,17 +32,33 @@ To identify the right module(s), scan the `index.md` file inside the most releva
 
 Available modules:
 ```
-articles, audit_log, bank_accounts, bank_statements, comments,
-company_events, company_roles, contracts, customer, customer_requirements,
-document_templates, employees, equipment, exercise_tags, exercises,
-expense_categories, expenses, funding_opportunities, funding_sources,
+articles, audit_log, bank_accounts, bank_statements, clients, comments,
+commercial_documents, company_events, company_roles, contracts, customer,
+customer_requirements, document_templates, employees, equipment, exercise_tags,
+exercises, expense_categories, expenses, funding_opportunities, funding_sources,
 grammar, health, hr_ops, hr_requests, job_application, job_posts, leave,
-librarian, market_research, notifications, onboarding, payslips,
-personal_notes, personal_particular, rachel_ai, reimbursement,
-renewal_contract_workflow, task_ai_instructions, task_projects,
-task_recurrences, tasks, technical_reports, timesheets, user_requirements,
-whitelist
+librarian, market_research, notifications, onboarding, payslips, personal_notes,
+personal_particular, rachel_ai, reimbursement, renewal_contract_workflow,
+task_ai_instructions, task_projects, task_recurrences, tasks, technical_reports,
+timesheets, user_requirements, whitelist
 ```
+
+Three modules carry a `## How to use this module` section after the endpoint
+table — read it before answering, it explains the derived fields, the ordering
+rules, and the create/edit ownership that the endpoint tables alone cannot
+convey:
+
+- **`clients`** — the current CRM surface. Dashboard with stats, client CRUD,
+  the interaction timeline (entry types, attendees, attachments, linked
+  commercial documents), the document picker, and the per-client commercial
+  summary.
+- **`commercial_documents`** — quotation / contract / invoice / receipt / NDA
+  registry: server-issued numbering, parent chaining, derived payment posture,
+  attachment upload and backend-streamed PDF reads.
+- **`customer`** — **legacy**. Kept for backward compatibility only; reads and
+  writes the same `customers` rows as `clients`. Prefer `clients` for new work.
+
+Do not guess module names — list `api_doc/` before citing one.
 
 ## Step 2: Select API Endpoint(s)
 

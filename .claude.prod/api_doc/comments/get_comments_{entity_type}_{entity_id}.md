@@ -30,10 +30,10 @@ List Thread. Requires authentication.
       ],
       "file_urls": [
         {
-          "file_url": {},
-          "filename": {},
-          "content_type": {},
-          "size_bytes": {}
+          "file_url": "string",
+          "filename": "string",
+          "content_type": "string",
+          "size_bytes": 0
         }
       ],
       "is_deleted": false,

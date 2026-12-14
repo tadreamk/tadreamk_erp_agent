@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/score-exercise
 
-Score Exercise. Requires authentication.
+Score Exercise. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

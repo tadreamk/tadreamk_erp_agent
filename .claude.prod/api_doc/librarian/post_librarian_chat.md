@@ -1,6 +1,6 @@
 # POST /librarian/chat
 
-Chat. Requires authentication.
+Chat. Requires `librarian` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

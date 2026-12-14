@@ -1,6 +1,6 @@
 # GET /exercise-tags
 
-List Exercise Tags. Requires authentication.
+List Exercise Tags. Requires `exercise` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

@@ -1,6 +1,6 @@
 # GET /payslips
 
-List Payslips. Requires authentication.
+List Payslips. Requires `payslip` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

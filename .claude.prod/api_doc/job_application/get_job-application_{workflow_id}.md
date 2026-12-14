@@ -1,6 +1,6 @@
 # GET /job-application/{workflow_id}
 
-Get Workflow. Requires authentication.
+Get Workflow. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

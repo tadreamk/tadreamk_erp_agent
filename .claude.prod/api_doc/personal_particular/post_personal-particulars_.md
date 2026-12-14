@@ -1,18 +1,6 @@
 # POST /personal-particulars/
 
-Create Personal Particular. Requires `)
-    try:
-        entry = personal_particular_write_ops.create_personal_particular(
-            db,
-            username=username,
-            created_by=user.username,
-            fields=payload.model_dump(exclude_unset=True),
-        )
-    except PersonalParticularCreateError as exc:
-        raise HTTPException(status_code=exc.status_code, detail=exc.message) from exc
-    return APIResponse(
-        success=True,
-        message=` whitelist.
+Create Personal Particular. Requires `personal-particulars` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

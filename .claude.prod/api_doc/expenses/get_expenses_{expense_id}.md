@@ -1,6 +1,6 @@
 # GET /expenses/{expense_id}
 
-Get Expense. Requires authentication.
+Get Expense. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,10 +1,6 @@
 # GET /hr-requests/all/{request_id}
 
-Get Request For Oversight. Requires `)
-    row = get_hr_request_or_404(db, request_id)
-    return APIResponse(
-        success=True,
-        message=` whitelist.
+Get Request For Oversight. Requires `hr-request` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

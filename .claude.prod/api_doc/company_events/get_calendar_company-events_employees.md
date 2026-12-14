@@ -1,6 +1,6 @@
 # GET /calendar/company-events/employees
 
-List Employees For Picker. Requires authentication.
+List Employees For Picker. Requires `company-events` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

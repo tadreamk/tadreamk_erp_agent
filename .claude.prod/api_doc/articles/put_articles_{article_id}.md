@@ -1,6 +1,6 @@
 # PUT /articles/{article_id}
 
-Update Article. Requires authentication.
+Update Article. Requires `articles` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

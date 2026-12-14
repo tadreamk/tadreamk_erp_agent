@@ -1,6 +1,6 @@
 # GET /calendar/company-events/list
 
-List Company Events Paginated. Requires authentication.
+List Company Events Paginated. Requires `company-events` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

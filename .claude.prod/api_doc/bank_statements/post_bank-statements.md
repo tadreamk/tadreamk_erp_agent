@@ -1,6 +1,6 @@
 # POST /bank-statements
 
-Create Bank Statement. Requires authentication.
+Create Bank Statement. Requires `bank-statements` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

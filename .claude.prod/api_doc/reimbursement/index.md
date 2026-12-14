@@ -12,13 +12,13 @@ Authentication: See per-endpoint docs. Most endpoints require JWT (`Authorizatio
 
 | Method | Path | Auth | Description | File |
 |--------|------|------|-------------|------|
-| GET | /reimbursement/finance/requests | Authenticated employee | List Finance Requests | [get_reimbursement_finance_requests.md](get_reimbursement_finance_requests.md) |
+| GET | /reimbursement/finance/requests | `reimbursement` whitelist | List Finance Requests | [get_reimbursement_finance_requests.md](get_reimbursement_finance_requests.md) |
 | GET | /reimbursement/finance/{request_id} | Authenticated employee | Get Finance Request | [get_reimbursement_finance_{request_id}.md](get_reimbursement_finance_{request_id}.md) |
-| PUT | /reimbursement/finance/{request_id}/allocation | Authenticated employee | Update Allocation Route | [put_reimbursement_finance_{request_id}_allocation.md](put_reimbursement_finance_{request_id}_allocation.md) |
-| POST | /reimbursement/finance/{request_id}/approve | Authenticated employee | Finance Approve Route | [post_reimbursement_finance_{request_id}_approve.md](post_reimbursement_finance_{request_id}_approve.md) |
-| PUT | /reimbursement/finance/{request_id}/expense-category | Authenticated employee | Assign Category Route | [put_reimbursement_finance_{request_id}_expense-category.md](put_reimbursement_finance_{request_id}_expense-category.md) |
-| POST | /reimbursement/finance/{request_id}/reject | Authenticated employee | Finance Reject Route | [post_reimbursement_finance_{request_id}_reject.md](post_reimbursement_finance_{request_id}_reject.md) |
-| POST | /reimbursement/finance/{request_id}/send-to-ceo | Authenticated employee | Send To Ceo Route | [post_reimbursement_finance_{request_id}_send-to-ceo.md](post_reimbursement_finance_{request_id}_send-to-ceo.md) |
+| PUT | /reimbursement/finance/{request_id}/allocation | `reimbursement` whitelist | Update Allocation Route | [put_reimbursement_finance_{request_id}_allocation.md](put_reimbursement_finance_{request_id}_allocation.md) |
+| POST | /reimbursement/finance/{request_id}/approve | `reimbursement` whitelist | Finance Approve Route | [post_reimbursement_finance_{request_id}_approve.md](post_reimbursement_finance_{request_id}_approve.md) |
+| PUT | /reimbursement/finance/{request_id}/expense-category | `reimbursement` whitelist | Assign Category Route | [put_reimbursement_finance_{request_id}_expense-category.md](put_reimbursement_finance_{request_id}_expense-category.md) |
+| POST | /reimbursement/finance/{request_id}/reject | `reimbursement` whitelist | Finance Reject Route | [post_reimbursement_finance_{request_id}_reject.md](post_reimbursement_finance_{request_id}_reject.md) |
+| POST | /reimbursement/finance/{request_id}/send-to-ceo | `reimbursement` whitelist | Send To Ceo Route | [post_reimbursement_finance_{request_id}_send-to-ceo.md](post_reimbursement_finance_{request_id}_send-to-ceo.md) |
 | GET | /reimbursement/me/requests | Authenticated employee | List My Requests | [get_reimbursement_me_requests.md](get_reimbursement_me_requests.md) |
 | POST | /reimbursement/me/requests | Authenticated employee | Create My Request | [post_reimbursement_me_requests.md](post_reimbursement_me_requests.md) |
 | POST | /reimbursement/me/upload-receipt | Authenticated employee | Upload Receipt | [post_reimbursement_me_upload-receipt.md](post_reimbursement_me_upload-receipt.md) |

@@ -1,6 +1,6 @@
 # POST /user-requirements/{story_id}/ai-edit-from-annotations
 
-Ai Annotation Edit. Requires authentication.
+Ai Annotation Edit. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

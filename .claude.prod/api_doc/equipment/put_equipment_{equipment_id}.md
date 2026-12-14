@@ -1,6 +1,6 @@
 # PUT /equipment/{equipment_id}
 
-Update Equipment. Requires authentication.
+Update Equipment. Requires `equipment-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

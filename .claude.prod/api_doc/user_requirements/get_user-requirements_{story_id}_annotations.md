@@ -1,6 +1,6 @@
 # GET /user-requirements/{story_id}/annotations
 
-List Annotations. Requires authentication.
+List Annotations. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |
@@ -31,13 +31,13 @@ List Annotations. Requires authentication.
       ],
       "replies": [
         {
-          "id": {},
-          "parent_annotation_id": {},
-          "comment": {},
-          "is_ai_generated": {},
-          "created_by": {},
-          "created_by_preferred_name": {},
-          "created_at": {}
+          "id": "string",
+          "parent_annotation_id": "string",
+          "comment": "string",
+          "is_ai_generated": false,
+          "created_by": "string",
+          "created_by_preferred_name": "string",
+          "created_at": "datetime"
         }
       ]
     }

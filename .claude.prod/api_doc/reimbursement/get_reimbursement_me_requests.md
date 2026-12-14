@@ -39,9 +39,9 @@ List My Requests. Requires authentication.
       ],
       "funding_allocation_resolved": [
         {
-          "funding_source_id": {},
-          "amount": {},
-          "source_name": {}
+          "funding_source_id": "uuid",
+          "amount": "string",
+          "source_name": "string"
         }
       ],
       "employee_note": "string",

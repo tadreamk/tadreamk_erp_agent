@@ -1,6 +1,6 @@
 # POST /librarian/confirm-action
 
-Confirm Action. Requires authentication.
+Confirm Action. Requires `librarian` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

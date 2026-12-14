@@ -1,6 +1,6 @@
 # GET /payslips/{payslip_id}
 
-Get Payslip. Requires authentication.
+Get Payslip. Requires `payslip` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # PUT /expenses/{expense_id}
 
-Update Expense Route. Requires authentication.
+Update Expense Route. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # POST /expense-categories
 
-Create Expense Category Route. Requires authentication.
+Create Expense Category Route. Requires `expense-management` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

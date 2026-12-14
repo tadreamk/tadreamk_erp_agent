@@ -1,6 +1,6 @@
 # DELETE /expenses/{expense_id}
 
-Soft Delete Expense Route. Requires authentication.
+Soft Delete Expense Route. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

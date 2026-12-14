@@ -1,6 +1,6 @@
 # DELETE /market-research/{company_id}
 
-Soft Delete Company. Requires authentication.
+Soft Delete Company. Requires `market-research` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

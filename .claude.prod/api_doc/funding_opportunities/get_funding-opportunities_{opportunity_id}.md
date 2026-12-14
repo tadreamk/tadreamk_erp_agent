@@ -1,6 +1,6 @@
 # GET /funding-opportunities/{opportunity_id}
 
-Get Funding Opportunity. Requires authentication.
+Get Funding Opportunity. Requires `funding-sources` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

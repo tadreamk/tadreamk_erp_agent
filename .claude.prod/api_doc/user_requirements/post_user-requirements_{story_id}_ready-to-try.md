@@ -1,6 +1,6 @@
 # POST /user-requirements/{story_id}/ready-to-try
 
-Ready To Try. Requires authentication.
+Ready To Try. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

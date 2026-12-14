@@ -25,8 +25,8 @@ List My Requests. Requires authentication.
       "created_by": "string",
       "requester": {
         "username": "string",
-        "preferred_name": {},
-        "work_email": {}
+        "preferred_name": "string",
+        "work_email": "string"
       }
     }
   ],

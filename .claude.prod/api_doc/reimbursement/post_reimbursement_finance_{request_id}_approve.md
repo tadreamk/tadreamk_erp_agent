@@ -1,6 +1,6 @@
 # POST /reimbursement/finance/{request_id}/approve
 
-Finance Approve Route. Requires authentication.
+Finance Approve Route. Requires `reimbursement` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

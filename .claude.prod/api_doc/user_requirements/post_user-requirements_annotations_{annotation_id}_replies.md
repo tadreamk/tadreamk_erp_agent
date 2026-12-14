@@ -1,6 +1,6 @@
 # POST /user-requirements/annotations/{annotation_id}/replies
 
-Create Reply. Requires authentication.
+Create Reply. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

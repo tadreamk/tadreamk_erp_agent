@@ -50,18 +50,18 @@ Submit Application. Requires authentication.
       {
         "id": "uuid",
         "job_post_id": "uuid",
-        "job_post_title": {},
+        "job_post_title": "string",
         "username": "string",
-        "username_preferred_name": {},
-        "family_name": {},
-        "given_name": {},
+        "username_preferred_name": "string",
+        "family_name": "string",
+        "given_name": "string",
         "email": "string",
         "phone": "string",
-        "linkedin_url": {},
-        "portfolio_url": {},
+        "linkedin_url": "string",
+        "portfolio_url": "string",
         "resume_url": "string",
         "cover_letter": "string",
-        "additional_info": {},
+        "additional_info": "string",
         "created_at": "datetime"
       }
     ],
@@ -69,8 +69,8 @@ Submit Application. Requires authentication.
     "assigned_exercise": {
       "id": "uuid",
       "title": "string",
-      "content": {},
-      "status": {}
+      "content": "string",
+      "status": "string"
     },
     "exercise_github_url": "string",
     "exercise_report_url": "string",
@@ -101,7 +101,7 @@ Submit Application. Requires authentication.
         "id": "uuid",
         "workflow_id": "uuid",
         "author_username": "string",
-        "author_preferred_name": {},
+        "author_preferred_name": "string",
         "content": "string",
         "created_at": "datetime",
         "updated_at": "datetime"

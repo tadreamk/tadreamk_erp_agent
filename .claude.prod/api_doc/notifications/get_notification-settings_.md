@@ -1,9 +1,6 @@
 # GET /notification-settings/
 
-List Settings. Requires `)
-    settings = email_settings_crud.get_all_settings(db)
-    return {
-        ` whitelist.
+List Settings. Requires `notification-settings` whitelist.
 
 **Response:**
 ```json
@@ -26,8 +23,5 @@ List Settings. Requires `)
 
 **Errors:**
 - `401` — Not authenticated
-- `403` — No `)
-    settings = email_settings_crud.get_all_settings(db)
-    return {
-        ` whitelist access
+- `403` — No `notification-settings` whitelist access
 - `404` — Not found

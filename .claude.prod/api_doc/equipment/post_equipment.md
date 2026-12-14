@@ -1,6 +1,6 @@
 # POST /equipment
 
-Create Equipment. Requires authentication.
+Create Equipment. Requires `equipment-management` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

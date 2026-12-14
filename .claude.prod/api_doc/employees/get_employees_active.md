@@ -1,8 +1,6 @@
 # GET /employees/active
 
-List Active For Picker. Requires `)
-    entries = employee_crud.list_active_employees_for_picker(db, q=q)
-    return {` whitelist.
+List Active For Picker. Requires `employees` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

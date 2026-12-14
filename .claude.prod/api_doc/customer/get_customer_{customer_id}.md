@@ -1,6 +1,6 @@
 # GET /customer/{customer_id}
 
-Get Customer. Requires authentication.
+Get Customer. Requires `customer-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |
@@ -26,6 +26,14 @@ Get Customer. Requires authentication.
   "source": "string",
   "note": "string",
   "is_active": false,
+  "client_status": "string",
+  "owner_username": "string",
+  "owner_preferred_name": "string",
+  "client_since": "date",
+  "payment_terms": "string",
+  "billing_currency": "string",
+  "last_interaction_at": "datetime",
+  "next_follow_up_at": "date",
   "created_at": "datetime",
   "created_by": "string",
   "created_by_preferred_name": "string",

@@ -1,6 +1,6 @@
 # DELETE /job-application/{workflow_id}/notes/{note_id}
 
-Delete Note. Requires authentication.
+Delete Note. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

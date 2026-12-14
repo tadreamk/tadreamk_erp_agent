@@ -1,6 +1,6 @@
 # POST /user-requirements/{story_id}/ai-edit
 
-Ai Prompt Edit. Requires authentication.
+Ai Prompt Edit. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

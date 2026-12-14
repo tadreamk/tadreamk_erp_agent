@@ -1,6 +1,6 @@
 # GET /job-posts
 
-List Job Posts. Requires authentication.
+List Job Posts. Public endpoint (no auth).
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |
@@ -9,6 +9,7 @@ List Job Posts. Requires authentication.
 | department | string | No |  |
 | job_type | JobTypeEnum | No |  |
 | search | string | No |  |
+| lang | JobPostLanguageEnum | No |  |
 | skip | integer | No |  |
 | limit | integer | No |  |
 

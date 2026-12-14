@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/archive
 
-Archive. Requires authentication.
+Archive. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

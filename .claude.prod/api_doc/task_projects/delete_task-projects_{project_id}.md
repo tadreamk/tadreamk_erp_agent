@@ -1,6 +1,6 @@
 # DELETE /task-projects/{project_id}
 
-Delete Task Project. Requires authentication.
+Delete Task Project. Requires `task-projects` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

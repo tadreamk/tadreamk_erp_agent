@@ -1,11 +1,6 @@
 # DELETE /personal-particulars/{username}
 
-Delete Personal Particular. Requires `)
-    removed = personal_particular_write_ops.delete_personal_particular(db, username)
-    if not removed:
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
-            detail=f` whitelist.
+Delete Personal Particular. Requires `personal-particulars` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

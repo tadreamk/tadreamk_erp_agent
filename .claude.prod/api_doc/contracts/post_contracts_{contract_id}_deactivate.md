@@ -1,11 +1,6 @@
 # POST /contracts/{contract_id}/deactivate
 
-Deactivate Contract. Requires `)
-    contract = get_contract_or_404_by_id(db, contract_id)
-    contract = contract_write_ops.deactivate_contract(db, contract=contract, caller=user.username)
-    return APIResponse(
-        success=True,
-        message=` whitelist.
+Deactivate Contract. Requires `contracts` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

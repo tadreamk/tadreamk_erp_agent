@@ -1,6 +1,6 @@
 # GET /expenses
 
-List Expenses. Requires authentication.
+List Expenses. Requires `expense-management` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |
@@ -31,9 +31,9 @@ List Expenses. Requires authentication.
       ],
       "funding_allocation_resolved": [
         {
-          "funding_source_id": {},
-          "amount": {},
-          "source_name": {}
+          "funding_source_id": "uuid",
+          "amount": "string",
+          "source_name": "string"
         }
       ],
       "status": "string",

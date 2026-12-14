@@ -20,9 +20,9 @@ List Company Events In Window. Requires authentication.
       "location": "string",
       "participants": [
         {
-          "username": {},
-          "preferred_name": {},
-          "work_email": {}
+          "username": "string",
+          "preferred_name": "string",
+          "work_email": "string"
         }
       ],
       "participant_count": 0,
