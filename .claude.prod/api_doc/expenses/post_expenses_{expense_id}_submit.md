@@ -1,6 +1,6 @@
 # POST /expenses/{expense_id}/submit
 
-Submit Expense Route. Requires authentication.
+Submit Expense Route. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

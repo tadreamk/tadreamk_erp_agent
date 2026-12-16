@@ -1,6 +1,6 @@
 # GET /librarian/conversations
 
-List Conversations. Requires authentication.
+List Conversations. Requires `librarian` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

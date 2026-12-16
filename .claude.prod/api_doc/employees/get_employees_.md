@@ -1,12 +1,6 @@
 # GET /employees/
 
-List Employees. Requires `)
-    entries, total = employee_crud.search_employees(
-        db, search=search, include_inactive=include_inactive, page=page, limit=limit
-    )
-    audit_names = preferred_names(db, (u for e in entries for u in (e.created_by, e.updated_by)))
-    return {
-        ` whitelist.
+List Employees. Requires `employees` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

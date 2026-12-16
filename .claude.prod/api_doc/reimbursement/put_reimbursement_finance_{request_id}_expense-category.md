@@ -1,6 +1,6 @@
 # PUT /reimbursement/finance/{request_id}/expense-category
 
-Assign Category Route. Requires authentication.
+Assign Category Route. Requires `reimbursement` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

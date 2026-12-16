@@ -1,6 +1,6 @@
 # PUT /expense-categories/{category_id}
 
-Update Expense Category Route. Requires authentication.
+Update Expense Category Route. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

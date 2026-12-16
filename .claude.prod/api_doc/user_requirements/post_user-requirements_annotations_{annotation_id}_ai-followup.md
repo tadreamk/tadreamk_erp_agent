@@ -1,6 +1,6 @@
 # POST /user-requirements/annotations/{annotation_id}/ai-followup
 
-Ai Followup. Requires authentication.
+Ai Followup. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # PUT /user-requirements/{story_id}
 
-Update Story. Requires authentication.
+Update Story. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

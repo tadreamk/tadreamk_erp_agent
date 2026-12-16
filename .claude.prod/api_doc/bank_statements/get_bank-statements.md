@@ -1,6 +1,6 @@
 # GET /bank-statements
 
-List Bank Statements. Requires authentication.
+List Bank Statements. Requires `bank-statements` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |
@@ -27,12 +27,12 @@ List Bank Statements. Requires authentication.
       "note": "string",
       "attachments": [
         {
-          "file_id": {},
-          "filename": {},
-          "file_url": {},
-          "file_size": {},
-          "content_type": {},
-          "is_active": {}
+          "file_id": "string",
+          "filename": "string",
+          "file_url": "string",
+          "file_size": 0,
+          "content_type": "string",
+          "is_active": true
         }
       ],
       "is_active": false,
@@ -44,16 +44,16 @@ List Bank Statements. Requires authentication.
       "updated_by_preferred_name": "string",
       "records": [
         {
-          "id": {},
-          "bank_statement_id": {},
-          "transaction_date": {},
-          "description": {},
-          "deposit_amount": {},
-          "withdrawal_amount": {},
-          "running_balance": {},
-          "record_order": {},
-          "created_at": {},
-          "updated_at": {}
+          "id": "uuid",
+          "bank_statement_id": "uuid",
+          "transaction_date": "date",
+          "description": "string",
+          "deposit_amount": "string",
+          "withdrawal_amount": "string",
+          "running_balance": "string",
+          "record_order": 0,
+          "created_at": "datetime",
+          "updated_at": "datetime"
         }
       ]
     }

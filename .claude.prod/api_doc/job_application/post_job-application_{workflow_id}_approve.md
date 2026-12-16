@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/approve
 
-Approve. Requires authentication.
+Approve. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

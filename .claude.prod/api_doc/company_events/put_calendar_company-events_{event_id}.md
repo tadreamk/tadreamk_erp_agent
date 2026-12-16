@@ -1,6 +1,6 @@
 # PUT /calendar/company-events/{event_id}
 
-Update Company Event. Requires authentication.
+Update Company Event. Requires `company-events` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

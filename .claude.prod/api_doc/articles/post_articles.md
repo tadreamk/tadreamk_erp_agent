@@ -1,6 +1,6 @@
 # POST /articles
 
-Create Article. Requires authentication.
+Create Article. Requires `articles` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

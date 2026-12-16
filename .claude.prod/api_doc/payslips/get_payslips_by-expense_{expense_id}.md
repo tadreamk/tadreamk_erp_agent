@@ -1,6 +1,6 @@
 # GET /payslips/by-expense/{expense_id}
 
-Get Payslip By Expense. Requires authentication.
+Get Payslip By Expense. Requires `payslip` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

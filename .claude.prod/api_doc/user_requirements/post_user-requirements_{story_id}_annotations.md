@@ -1,6 +1,6 @@
 # POST /user-requirements/{story_id}/annotations
 
-Create Annotation. Requires authentication.
+Create Annotation. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

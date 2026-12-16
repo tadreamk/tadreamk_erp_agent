@@ -1,6 +1,6 @@
 # GET /exercises
 
-List Exercises. Requires authentication.
+List Exercises. Requires `exercise` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |
@@ -22,9 +22,9 @@ List Exercises. Requires authentication.
       "status": "string",
       "tags": [
         {
-          "id": {},
-          "name": {},
-          "status": {}
+          "id": "uuid",
+          "name": "string",
+          "status": "string"
         }
       ],
       "is_active": false,

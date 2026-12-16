@@ -1,18 +1,6 @@
 # GET /contracts/
 
-List Contracts. Requires `)
-    rows, total = contract_queries.list_contracts_paginated(
-        db,
-        search=search,
-        include_inactive_employees=include_inactive_employees,
-        include_inactive_contracts=include_inactive_contracts,
-        page=page,
-        limit=limit,
-    )
-    log_sensitive_read(
-        db,
-        caller_username=user.username,
-        endpoint=` whitelist.
+List Contracts. Requires `contracts` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

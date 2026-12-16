@@ -1,6 +1,6 @@
 # GET /funding-opportunities
 
-List Funding Opportunities. Requires authentication.
+List Funding Opportunities. Requires `funding-sources` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

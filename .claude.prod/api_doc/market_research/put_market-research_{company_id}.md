@@ -1,6 +1,6 @@
 # PUT /market-research/{company_id}
 
-Update Company. Requires authentication.
+Update Company. Requires `market-research` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

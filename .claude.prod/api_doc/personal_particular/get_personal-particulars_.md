@@ -1,17 +1,6 @@
 # GET /personal-particulars/
 
-List Personal Particulars. Requires `)
-    rows, total = personal_particular_queries.list_personal_particulars_left_join_employee(
-        db,
-        search=search,
-        include_inactive=include_inactive,
-        page=page,
-        limit=limit,
-    )
-    log_sensitive_read(
-        db,
-        caller_username=user.username,
-        endpoint=` whitelist.
+List Personal Particulars. Requires `personal-particulars` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/assign-exercise
 
-Assign Exercise. Requires authentication.
+Assign Exercise. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # POST /document-templates/{template_id}/preview-pdf
 
-Generate Document Template Preview Pdf. Requires authentication.
+Generate Document Template Preview Pdf. Requires `document-templates` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

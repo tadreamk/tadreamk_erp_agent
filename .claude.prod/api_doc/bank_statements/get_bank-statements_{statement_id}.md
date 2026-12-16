@@ -1,6 +1,6 @@
 # GET /bank-statements/{statement_id}
 
-Get Bank Statement. Requires authentication.
+Get Bank Statement. Requires `bank-statements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # GET /funding-sources
 
-List Funding Sources. Requires authentication.
+List Funding Sources. Requires `funding-sources` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

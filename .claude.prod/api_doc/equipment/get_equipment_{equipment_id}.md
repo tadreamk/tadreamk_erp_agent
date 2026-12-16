@@ -1,6 +1,6 @@
 # GET /equipment/{equipment_id}
 
-Get Equipment. Requires authentication.
+Get Equipment. Requires `equipment-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

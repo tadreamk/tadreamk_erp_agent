@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/interview-propose
 
-Interview Propose. Requires authentication.
+Interview Propose. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

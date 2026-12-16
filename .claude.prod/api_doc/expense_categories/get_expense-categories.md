@@ -1,6 +1,6 @@
 # GET /expense-categories
 
-List Expense Categories. Requires authentication.
+List Expense Categories. Requires `expense-management` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

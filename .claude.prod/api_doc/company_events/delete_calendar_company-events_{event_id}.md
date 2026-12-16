@@ -1,6 +1,6 @@
 # DELETE /calendar/company-events/{event_id}
 
-Delete Company Event. Requires authentication.
+Delete Company Event. Requires `company-events` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

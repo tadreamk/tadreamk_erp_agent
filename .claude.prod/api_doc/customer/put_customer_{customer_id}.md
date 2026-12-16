@@ -1,6 +1,6 @@
 # PUT /customer/{customer_id}
 
-Update Customer. Requires authentication.
+Update Customer. Requires `customer-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |
@@ -24,6 +24,11 @@ Update Customer. Requires authentication.
 | industry | CustomerIndustryEnum | No |  |
 | source | CustomerSourceEnum | No |  |
 | note | string | No |  |
+| client_status | ClientStatusEnum | No |  |
+| owner_username | string | No |  |
+| client_since | string | No |  |
+| payment_terms | string | No |  |
+| billing_currency | string | No |  |
 
 **Response:**
 ```json
@@ -44,6 +49,14 @@ Update Customer. Requires authentication.
   "source": "string",
   "note": "string",
   "is_active": false,
+  "client_status": "string",
+  "owner_username": "string",
+  "owner_preferred_name": "string",
+  "client_since": "date",
+  "payment_terms": "string",
+  "billing_currency": "string",
+  "last_interaction_at": "datetime",
+  "next_follow_up_at": "date",
   "created_at": "datetime",
   "created_by": "string",
   "created_by_preferred_name": "string",

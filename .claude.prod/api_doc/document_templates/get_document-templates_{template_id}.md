@@ -1,6 +1,6 @@
 # GET /document-templates/{template_id}
 
-Get Document Template. Requires authentication.
+Get Document Template. Requires `document-templates` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |
@@ -21,7 +21,7 @@ Get Document Template. Requires authentication.
       "data_type": "string",
       "description": "string",
       "options": [
-        {}
+        "string"
       ],
       "input_by_role": "string",
       "input_by_username": "string",

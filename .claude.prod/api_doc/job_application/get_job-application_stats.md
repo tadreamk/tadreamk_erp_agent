@@ -1,6 +1,6 @@
 # GET /job-application/stats
 
-Workflow Stats. Requires authentication.
+Workflow Stats. Requires `job-applications` whitelist.
 
 **Response:**
 ```json
@@ -22,4 +22,5 @@ Workflow Stats. Requires authentication.
 
 **Errors:**
 - `401` — Not authenticated
+- `403` — No `job-applications` whitelist access
 - `404` — Not found

@@ -1,6 +1,6 @@
 # PUT /task-projects/{project_id}
 
-Update Task Project Route. Requires authentication.
+Update Task Project Route. Requires `task-projects` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,16 +1,6 @@
 # PUT /personal-particulars/{username}
 
-Update Personal Particular. Requires `)
-    entry = personal_particular_write_ops.update_personal_particular(
-        db,
-        username,
-        updated_by=user.username,
-        fields=payload.model_dump(exclude_unset=True),
-    )
-    if not entry:
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
-            detail=f` whitelist.
+Update Personal Particular. Requires `personal-particulars` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

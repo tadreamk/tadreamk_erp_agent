@@ -1,6 +1,6 @@
 # POST /user-requirements/ai
 
-Ai Create. Requires authentication.
+Ai Create. Requires `user-requirements` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

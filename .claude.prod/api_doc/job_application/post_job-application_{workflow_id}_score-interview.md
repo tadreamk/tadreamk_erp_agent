@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/score-interview
 
-Score Interview. Requires authentication.
+Score Interview. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

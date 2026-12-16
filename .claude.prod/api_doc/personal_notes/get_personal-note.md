@@ -23,8 +23,8 @@ List Notes. Requires authentication.
       "author_preferred_name": "string",
       "shared_with": [
         {
-          "username": {},
-          "preferred_name": {}
+          "username": "string",
+          "preferred_name": "string"
         }
       ],
       "is_mine": false,

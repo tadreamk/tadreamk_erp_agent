@@ -1,6 +1,6 @@
 # POST /job-application/{workflow_id}/interview-finish
 
-Interview Finish. Requires authentication.
+Interview Finish. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

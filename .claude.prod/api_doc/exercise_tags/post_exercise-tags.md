@@ -1,6 +1,6 @@
 # POST /exercise-tags
 
-Create Exercise Tag. Requires authentication.
+Create Exercise Tag. Requires `exercise` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

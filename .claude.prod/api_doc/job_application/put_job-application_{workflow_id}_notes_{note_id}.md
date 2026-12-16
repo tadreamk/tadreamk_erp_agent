@@ -1,6 +1,6 @@
 # PUT /job-application/{workflow_id}/notes/{note_id}
 
-Update Note. Requires authentication.
+Update Note. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

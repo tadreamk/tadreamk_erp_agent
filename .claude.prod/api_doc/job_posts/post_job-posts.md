@@ -1,6 +1,6 @@
 # POST /job-posts
 
-Create Job Post. Requires authentication.
+Create Job Post. Requires `job-posts` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

@@ -1,6 +1,6 @@
 # DELETE /bank-statements/{statement_id}
 
-Delete Bank Statement. Requires authentication.
+Delete Bank Statement. Requires `bank-statements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

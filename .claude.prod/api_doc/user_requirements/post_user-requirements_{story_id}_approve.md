@@ -1,6 +1,6 @@
 # POST /user-requirements/{story_id}/approve
 
-Approve To Live. Requires authentication.
+Approve To Live. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

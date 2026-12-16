@@ -1,6 +1,6 @@
 # POST /bank-statements/{statement_id}/attachments
 
-Upload Bank Statement Attachment. Requires authentication.
+Upload Bank Statement Attachment. Requires `bank-statements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

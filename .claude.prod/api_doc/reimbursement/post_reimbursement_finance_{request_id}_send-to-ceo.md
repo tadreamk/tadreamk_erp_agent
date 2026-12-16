@@ -1,6 +1,6 @@
 # POST /reimbursement/finance/{request_id}/send-to-ceo
 
-Send To Ceo Route. Requires authentication.
+Send To Ceo Route. Requires `reimbursement` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # PUT /exercises/{exercise_id}
 
-Update Exercise. Requires authentication.
+Update Exercise. Requires `exercise` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

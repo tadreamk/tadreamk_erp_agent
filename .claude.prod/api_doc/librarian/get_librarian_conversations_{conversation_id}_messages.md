@@ -1,6 +1,6 @@
 # GET /librarian/conversations/{conversation_id}/messages
 
-List Messages. Requires authentication.
+List Messages. Requires `librarian` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |
@@ -23,17 +23,17 @@ List Messages. Requires authentication.
       "bot_response": "string",
       "created_at": "datetime",
       "proposal": {
-        "proposal_id": {},
-        "kind": {},
-        "matched_endpoint": {},
-        "http_method": {},
-        "path": {},
+        "proposal_id": "string",
+        "kind": "string",
+        "matched_endpoint": "string",
+        "http_method": "string",
+        "path": "string",
         "request_body": {},
-        "human_summary": {},
-        "draft_title": {},
-        "draft_body": {},
-        "item_url_template": {},
-        "response_id_field": {}
+        "human_summary": "",
+        "draft_title": "string",
+        "draft_body": "string",
+        "item_url_template": "string",
+        "response_id_field": "string"
       }
     }
   ],

@@ -1,6 +1,6 @@
 # POST /expenses/{expense_id}/reject
 
-Reject Expense Route. Requires authentication.
+Reject Expense Route. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

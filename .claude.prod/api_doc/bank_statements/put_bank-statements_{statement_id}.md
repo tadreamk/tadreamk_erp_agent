@@ -1,6 +1,6 @@
 # PUT /bank-statements/{statement_id}
 
-Save Bank Statement. Requires authentication.
+Save Bank Statement. Requires `bank-statements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

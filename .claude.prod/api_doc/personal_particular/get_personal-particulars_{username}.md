@@ -1,11 +1,6 @@
 # GET /personal-particulars/{username}
 
-Get Personal Particular. Requires `)
-    entry = get_personal_particular_or_404_by_username(db, username)
-    log_sensitive_read(
-        db,
-        caller_username=user.username,
-        endpoint=f` whitelist.
+Get Personal Particular. Requires `personal-particulars` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # GET /user-requirements/{story_id}
 
-Get Story. Requires authentication.
+Get Story. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

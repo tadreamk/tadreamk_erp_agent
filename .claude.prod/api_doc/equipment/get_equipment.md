@@ -1,6 +1,6 @@
 # GET /equipment
 
-List Equipment. Requires authentication.
+List Equipment. Requires `equipment-management` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

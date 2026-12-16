@@ -1,6 +1,6 @@
 # PUT /funding-opportunities/{opportunity_id}/stage
 
-Update Funding Opportunity Stage. Requires authentication.
+Update Funding Opportunity Stage. Requires `funding-sources` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

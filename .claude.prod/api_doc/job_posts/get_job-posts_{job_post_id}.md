@@ -1,11 +1,16 @@
 # GET /job-posts/{job_post_id}
 
-Get Job Post. Requires authentication.
+Get Job Post. Public endpoint (no auth).
 
 **Path Parameters:**
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | job_post_id | string |  |
+
+**Query Parameters:**
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| lang | JobPostLanguageEnum | No |  |
 
 **Response:**
 ```json

@@ -1,6 +1,6 @@
 # PUT /job-application/{workflow_id}/bookmark
 
-Toggle Bookmark. Requires authentication.
+Toggle Bookmark. Requires `job-applications` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

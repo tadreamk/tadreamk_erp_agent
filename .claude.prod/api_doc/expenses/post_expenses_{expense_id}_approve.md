@@ -1,6 +1,6 @@
 # POST /expenses/{expense_id}/approve
 
-Approve Expense Route. Requires authentication.
+Approve Expense Route. Requires `expense-management` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

@@ -1,6 +1,6 @@
 # PUT /funding-sources/{source_id}
 
-Update Funding Source. Requires authentication.
+Update Funding Source. Requires `funding-sources` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

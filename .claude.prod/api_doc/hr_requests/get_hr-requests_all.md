@@ -1,15 +1,6 @@
 # GET /hr-requests/all
 
-List All Requests. Requires `)
-    rows, total = hr_request_service.list_all_requests(
-        db,
-        status_filter=status_filter,
-        q=q,
-        page=page,
-        limit=limit,
-    )
-    return {
-        ` whitelist.
+List All Requests. Requires `hr-request` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |
@@ -36,8 +27,8 @@ List All Requests. Requires `)
       "created_by": "string",
       "requester": {
         "username": "string",
-        "preferred_name": {},
-        "work_email": {}
+        "preferred_name": "string",
+        "work_email": "string"
       }
     }
   ],

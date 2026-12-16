@@ -1,6 +1,6 @@
 # GET /market-research/{company_id}
 
-Get Company. Requires authentication.
+Get Company. Requires `market-research` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

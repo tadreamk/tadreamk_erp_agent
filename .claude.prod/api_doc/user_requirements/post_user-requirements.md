@@ -1,6 +1,6 @@
 # POST /user-requirements
 
-Create Story. Requires authentication.
+Create Story. Requires `user-requirements` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

@@ -1,6 +1,6 @@
 # GET /user-requirements
 
-List Stories. Requires authentication.
+List Stories. Requires `user-requirements` whitelist.
 
 **Response:**
 ```json
@@ -26,4 +26,5 @@ List Stories. Requires authentication.
 
 **Errors:**
 - `401` — Not authenticated
+- `403` — No `user-requirements` whitelist access
 - `404` — Not found

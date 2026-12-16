@@ -1,6 +1,6 @@
 # POST /task-projects
 
-Create Task Project. Requires authentication.
+Create Task Project. Requires `task-projects` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

@@ -1,6 +1,6 @@
 # GET /task-projects/{project_id}
 
-Get Task Project. Requires authentication.
+Get Task Project. Requires `task-projects` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

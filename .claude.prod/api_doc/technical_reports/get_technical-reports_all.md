@@ -1,6 +1,6 @@
 # GET /technical-reports/all
 
-List All Reports. Requires authentication.
+List All Reports. Requires `technical-reports` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

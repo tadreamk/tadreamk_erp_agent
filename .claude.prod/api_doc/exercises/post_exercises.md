@@ -1,6 +1,6 @@
 # POST /exercises
 
-Create Exercise. Requires authentication.
+Create Exercise. Requires `exercise` whitelist.
 
 **Request Body:**
 | Field | Type | Required | Description |

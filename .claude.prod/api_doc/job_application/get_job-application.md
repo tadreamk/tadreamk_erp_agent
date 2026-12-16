@@ -1,6 +1,6 @@
 # GET /job-application
 
-List Workflows. Requires authentication.
+List Workflows. Requires `job-applications` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

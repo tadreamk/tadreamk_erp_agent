@@ -1,6 +1,6 @@
 # POST /exercise-tags/{tag_id}/retire
 
-Retire Exercise Tag. Requires authentication.
+Retire Exercise Tag. Requires `exercise` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

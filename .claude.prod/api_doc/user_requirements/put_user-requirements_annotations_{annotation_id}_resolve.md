@@ -1,6 +1,6 @@
 # PUT /user-requirements/annotations/{annotation_id}/resolve
 
-Resolve Annotation. Requires authentication.
+Resolve Annotation. Requires `user-requirements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

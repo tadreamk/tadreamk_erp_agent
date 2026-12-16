@@ -1,6 +1,6 @@
 # POST /payslips/{payslip_id}/cancel
 
-Cancel Payslip. Requires authentication.
+Cancel Payslip. Requires `payslip` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

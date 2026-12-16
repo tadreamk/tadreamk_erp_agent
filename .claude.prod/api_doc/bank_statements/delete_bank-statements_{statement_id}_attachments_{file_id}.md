@@ -1,6 +1,6 @@
 # DELETE /bank-statements/{statement_id}/attachments/{file_id}
 
-Detach Bank Statement Attachment. Requires authentication.
+Detach Bank Statement Attachment. Requires `bank-statements` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |

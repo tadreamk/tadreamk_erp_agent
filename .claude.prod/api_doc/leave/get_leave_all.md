@@ -1,19 +1,6 @@
 # GET /leave/all
 
-List All Requests. Requires `)
-    rows, total = leave_crud.find_all(
-        db,
-        status_filter=status_filter,
-        leave_type=leave_type,
-        employee_username=employee_username,
-        manager_username=manager_username,
-        from_date=_parse_date(from_date),
-        to_date=_parse_date(to_date),
-        page=page,
-        limit=limit,
-    )
-    return {
-        ` whitelist.
+List All Requests. Requires `leave-management` whitelist.
 
 **Query Parameters:**
 | Parameter | Type | Required | Description |

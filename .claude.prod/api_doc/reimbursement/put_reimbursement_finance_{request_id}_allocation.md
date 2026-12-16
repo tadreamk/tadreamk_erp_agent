@@ -1,6 +1,6 @@
 # PUT /reimbursement/finance/{request_id}/allocation
 
-Update Allocation Route. Requires authentication.
+Update Allocation Route. Requires `reimbursement` whitelist.
 
 **Path Parameters:**
 | Parameter | Type | Description |
